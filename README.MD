@@ -8,4 +8,4 @@
 | **網路應用軟體設計** | 大三上 | the_bar_problem | El Farol 酒吧問題的多代理人模擬
 | **Unix程式設計** | 大三上 | pthread_merge_sort | 用 pthread 實作 merge sort
 | **平行程式設計** | 大三下 | mpi_communication_compare, openmp_pi_estimate, bitonic_sort  | 三種 MPI 寫法的傳輸時間比較、以 OpenMP 估算 π 方法比較、以 CUDA 實作 bitonic_sort
-| **作業系統實務** | 大三下 | ucos_ii_rm_edf  | ͔C/OS-II 核心實作 RM 與 EDF 排程
+| **作業系統實務** | 大三下 | ucos_ii_rm_edf  | μC/OS-II 核心實作 RM 與 EDF 排程
